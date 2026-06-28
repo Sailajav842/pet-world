@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pet World - Home</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff;
+}
+
+/* TOPBAR */
+
+.topbar{
+background:#1856c9;
+color:white;
+text-align:center;
+padding:10px;
+font-size:14px;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#111;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+align-items:center;
+}
+
+.navbar li{
+position:relative;
+}
+
+.navbar a{
+display:block;
+padding:18px 20px;
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+.navbar a:hover{
+background:#1856c9;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+.logo i{
+color:#3c84ff;
+margin-right:8px;
+}
+
+/* DROPDOWN */
+
+.dropdown{
+display:none;
+position:absolute;
+top:100%;
+left:0;
+background:#111;
+min-width:220px;
+}
+
+.dropdown a{
+border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.navbar li:hover .dropdown{
+display:block;
+}
+
+/* SLIDER */
+
+.carousel{
+position:relative;
+height:500px;
+overflow:hidden;
+}
+
+.slide{
+display:none;
+height:500px;
+}
+
+.slide.active{
+display:block;
+}
+
+.slide img{
+width:100%;
+height:500px;
+object-fit:cover;
+}
+
+.hero-content{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+color:white;
+text-align:center;
+z-index:2;
+}
+
+.hero-content h1{
+font-size:60px;
+text-shadow:2px 2px 10px black;
+margin-bottom:15px;
+}
+
+.hero-content p{
+font-size:22px;
+text-shadow:2px 2px 10px black;
+}
+
+.prev,.next{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+width:50px;
+height:50px;
+border:none;
+border-radius:50%;
+background:rgba(0,0,0,.5);
+color:white;
+font-size:24px;
+cursor:pointer;
+}
+
+.prev{
+left:20px;
+}
+
+.next{
+right:20px;
+}
+
+/* SERVICES */
+
+.content{
+padding:80px 20px;
+text-align:center;
+background:#f5f5f5;
+}
+
+.content h2{
+font-size:40px;
+color:#1856c9;
+margin-bottom:15px;
+}
+
+.services{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+width:280px;
+padding:25px;
+border-radius:15px;
+color:white;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.card:nth-child(1){
+background:linear-gradient(135deg,#1856c9,#3c84ff);
+}
+
+.card:nth-child(2){
+background:linear-gradient(135deg,#ff7b00,#ffb347);
+}
+
+.card:nth-child(3){
+background:linear-gradient(135deg,#28a745,#7ed957);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* FOOTER */
+
+.footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.navbar ul{
+flex-direction:column;
+}
+
+.hero-content h1{
+font-size:35px;
+}
+
+.hero-content p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+
+<div class="topbar">
+<i class="fas fa-phone"></i> +91 9876543210 |
+<i class="fas fa-envelope"></i> petworld@gmail.com |
+<i class="fas fa-clock"></i> Mon-Sat 9AM - 8PM
+</div>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<ul>
+
+<li>
+<a href="index.html" class="logo">
+<i class="fas fa-paw"></i> Pet World
+</a>
+</li>
+
+<li>
+<a href="index.html">
+<i class="fas fa-house"></i> Home
+</a>
+</li>
+
+<li>
+
+<a href="services.html">
+<i class="fas fa-briefcase-medical"></i> Services ▼
+</a>
+
+<div class="dropdown">
+
+<a href="veterinary.html">
+Veterinary Care
+</a>
+
+<a href="grooming.html">
+Pet Grooming
+</a>
+
+<a href="shopping.html">
+Pet Shopping
+</a>
+
+</div>
+
+</li>
+
+<li>
+<a href="about.html">
+<i class="fas fa-circle-info"></i> About
+</a>
+</li>
+
+<li>
+<a href="contact.html">
+<i class="fas fa-phone"></i> Contact
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<!-- SLIDER -->
+
+<div class="carousel">
+
+<div class="hero-content">
+
+<h1>🐾 Pet World</h1>
+
+<p>
+Professional Pet Care, Grooming &
+Veterinary Services
+</p>
+
+</div>
+
+<div class="slide active">
+<img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=1600">
+</div>
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1600">
+</div>
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=1600">
+</div>
+
+<button class="prev" onclick="changeSlide(-1)">
+❮
+</button>
+
+<button class="next" onclick="changeSlide(1)">
+❯
+</button>
+
+</div>
+
+<!-- SERVICES SECTION -->
+
+<section class="content">
+
+<h2>Welcome To Pet World</h2>
+
+<p>
+Your one-stop destination for complete pet care solutions.
+</p>
+
+<div class="services">
+
+<div class="card">
+
+<h3>Veterinary Care</h3>
+
+<p>
+Health checkups, vaccinations and treatments.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Pet Grooming</h3>
+
+<p>
+Bathing, trimming, nail care and styling.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Pet Shopping</h3>
+
+<p>
+Food, toys, accessories and healthcare products.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+© 2026 Pet World | All Rights Reserved
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+let index = 0;
+
+const slides =
+document.querySelectorAll(".slide");
+
+function showSlide(n){
+
+slides.forEach(slide =>
+slide.classList.remove("active"));
+
+index =
+(n + slides.length) %
+slides.length;
+
+slides[index]
+.classList.add("active");
+
+}
+
+function changeSlide(n){
+
+showSlide(index + n);
+
+}
+
+setInterval(()=>{
+
+changeSlide(1);
+
+},4000);
+
+</script>
+
+</body>
+</html>

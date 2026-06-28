@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us - Pet World</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* TOPBAR */
+
+.topbar{
+background:#1856c9;
+color:white;
+text-align:center;
+padding:10px;
+font-size:14px;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#111;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+align-items:center;
+}
+
+.navbar li{
+position:relative;
+}
+
+.navbar a{
+display:block;
+padding:18px 20px;
+color:white;
+text-decoration:none;
+}
+
+.navbar a:hover{
+background:#1856c9;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+.logo i{
+color:#3c84ff;
+margin-right:8px;
+}
+
+/* DROPDOWN */
+
+.dropdown{
+display:none;
+position:absolute;
+top:100%;
+left:0;
+background:#111;
+min-width:220px;
+}
+
+.navbar li:hover .dropdown{
+display:block;
+}
+
+/* HERO */
+
+.hero{
+height:300px;
+background:
+linear-gradient(rgba(0,0,0,.6),
+rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1517849845537-4d257902454a?w=1600");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px 10%;
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.contact-info{
+flex:1;
+min-width:300px;
+}
+
+.contact-info h2{
+color:#1856c9;
+margin-bottom:20px;
+}
+
+.contact-info p{
+margin-bottom:20px;
+font-size:18px;
+}
+
+.contact-form{
+flex:1;
+min-width:300px;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.contact-form h2{
+margin-bottom:20px;
+color:#1856c9;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact-form button{
+background:#1856c9;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.contact-form button:hover{
+background:#0f45a8;
+}
+
+.footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.navbar ul{
+flex-direction:column;
+}
+
+.hero h1{
+font-size:35px;
+}
+
+.contact{
+flex-direction:column;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+<i class="fas fa-phone"></i> +91 9876543210 |
+<i class="fas fa-envelope"></i> petworld@gmail.com |
+<i class="fas fa-clock"></i> Mon-Sat 9AM - 8PM
+</div>
+
+<div class="navbar">
+
+<ul>
+
+<li>
+<a href="index.html" class="logo">
+<i class="fas fa-paw"></i> Pet World
+</a>
+</li>
+
+<li><a href="index.html">Home</a></li>
+
+<li>
+
+<a href="services.html">
+Services ▼
+</a>
+
+<div class="dropdown">
+<a href="veterinary.html">Veterinary Care</a>
+<a href="grooming.html">Pet Grooming</a>
+<a href="shopping.html">Pet Shopping</a>
+</div>
+
+</li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<section class="hero">
+<h1>Contact Us</h1>
+</section>
+
+<section class="contact">
+
+<div class="contact-info">
+
+<h2>Get In Touch</h2>
+
+<p>
+<i class="fas fa-location-dot"></i>
+Chennai, Tamil Nadu, India
+</p>
+
+<p>
+<i class="fas fa-phone"></i>
++91 9876543210
+</p>
+
+<p>
+<i class="fas fa-envelope"></i>
+petworld@gmail.com
+</p>
+
+<p>
+<i class="fas fa-clock"></i>
+Mon - Sat : 9 AM - 8 PM
+</p>
+
+</div>
+
+<div class="contact-form">
+
+<h2>Send Message</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<input type="text" placeholder="Subject">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<div class="footer">
+© 2026 Pet World | All Rights Reserved
+</div>
+
+</body>
+</html>
